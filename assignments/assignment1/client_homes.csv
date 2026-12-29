@@ -1,0 +1,4 @@
+home,price,property_type,guests,bedrooms,beds,bathrooms,miles_to_downtown,minimum_nights,amenity_count,has_pool,has_hot_tub,pets_allowed,host_listings,superhost,latitude,longitude
+Home A: downtown condo,240,Apartment/Condo,4,1,2,1.0,0.8,1,50,1,0,0,40,1,36.152,-86.785
+Home B: East Nashville house,290,House,8,3,4,2.5,2.4,2,52,0,1,1,40,1,36.183,-86.745
+Home C: large group townhouse,950,Townhouse,14,4,9,4.5,1.6,2,48,0,0,0,40,1,36.178,-86.795
